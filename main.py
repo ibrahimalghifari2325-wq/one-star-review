@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write a deadpan one-star review of an everyday essential to /output/entry.txt."""
+"""Write a deadpan one-star review of an everyday essential to /output/entry.txt.
+
+The review files a complaint against sleep: eight hours taken, nothing fixed,
+no receipt. Kept deadpan throughout — no exclamation marks, no winking.
+"""
 
 import os
 
